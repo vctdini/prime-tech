@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prime Tech Soluções Tecnológicas | Sites, Software, Automação e IA</title>
+<meta name="description" content="A Prime Tech desenvolve sites, programas, sistemas sob medida, automações e soluções de inteligência artificial para empresas.">
+<meta name="theme-color" content="#0b2545">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f4f7fb;--surf:#fff;--ink:#0b1b3a;--mut:#51607a;--line:#dbe2ee;--ac:#0e7490;--acfg:#fff;--soft:#e6f4f8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1426;--surf:#111d35;--ink:#eaf0fb;--mut:#9fb0cc;--line:#223250;--ac:#22d3ee;--acfg:#04222b;--soft:#0f2a3d}}
+:root[data-theme="dark"]{--bg:#0a1426;--surf:#111d35;--ink:#eaf0fb;--mut:#9fb0cc;--line:#223250;--ac:#22d3ee;--acfg:#04222b;--soft:#0f2a3d}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surf);z-index:30}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surf);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo svg{width:30px;height:30px;color:var(--ac)}
+.logo small{display:block;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:-3px}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ac);color:var(--acfg);font-weight:700;padding:12px 22px;border-radius:12px;border:0;font:inherit;font-weight:700;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(14,116,144,.35)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:42px;height:42px;font-size:20px;cursor:pointer}
+@media (max-width:820px){
+ .links{display:none;position:absolute;left:0;right:0;top:68px;background:var(--surf);flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{padding:12px 0;border-bottom:1px solid var(--line)}
+ .burger{display:block}.nav .btn{display:none}
+}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#13407a 0,transparent 60%),linear-gradient(160deg,#071327,#0b2545);color:#fff;padding:84px 0 92px;overflow:hidden}
+.hero .grid{display:grid;gap:48px;align-items:center}
+@media (min-width:900px){.hero .grid{grid-template-columns:1.15fr .85fr}}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#67e8f9;border:1px solid rgba(103,232,249,.35);padding:6px 12px;border-radius:99px}
+.hero h1{font-size:clamp(34px,5.6vw,58px);font-weight:800;letter-spacing:-.03em;margin:18px 0}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#67e8f9,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:#c3d1ea;max-width:560px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn{background:#22d3ee;color:#04222b}
+.hero .btn.ghost{background:transparent;color:#fff}
+.term{background:rgba(7,19,39,.75);border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.4);overflow:hidden}
+.term .bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.1)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#334a73}
+.term pre{margin:0;padding:18px;font:13.5px/1.9 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#c3d1ea;white-space:pre-wrap}
+.term .g{color:#4ade80}.term .c{color:#67e8f9}.term .m{color:#7d92b8}
+section{padding:84px 0}
+.tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
+.sec-h{margin-bottom:44px;max-width:640px}
+.sec-h h2{font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.02em;margin:10px 0 12px}
+.sec-h p{color:var(--mut);margin:0}
+.cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--ac);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:24px;height:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--mut);margin:0 0 14px;font-size:15px}
+.card ul{list-style:none;margin:0;padding:0;font-size:14px;font-weight:600}
+.card li{padding:4px 0 4px 22px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--ac)}
+.card.cta-card{background:linear-gradient(160deg,#0b2545,#13407a);color:#fff;border:0;display:flex;flex-direction:column;justify-content:center}
+.card.cta-card p{color:#c3d1ea}
+.card.cta-card .btn{background:#22d3ee;color:#04222b;align-self:flex-start}
+.alt{background:var(--surf);border-block:1px solid var(--line)}
+.steps{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s}
+.step{position:relative;padding:24px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:34px;font-weight:800;color:var(--ac);opacity:.9;display:block;margin-bottom:8px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.vals{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.val{padding:26px;border-radius:18px;background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--ac)}
+.val h3{font-size:18px;margin-bottom:6px}.val p{margin:0;color:var(--mut);font-size:15px}
+.contact{display:grid;gap:36px}
+@media (min-width:900px){.contact{grid-template-columns:.9fr 1.1fr}}
+form{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px}
+label{font-size:13px;font-weight:700;color:var(--mut)}
+input,select,textarea{width:100%;margin-top:6px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.wa{display:inline-flex;margin-top:18px;background:#16a34a;color:#fff}
+.wa:hover{box-shadow:0 8px 22px rgba(22,163,74,.35)}
+.hp{position:absolute;left:-9999px}
+footer{background:#071327;color:#9fb0cc;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#topo" class="logo" aria-label="Prime Tech">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l11 6.3v12.4L16 28 5 21.7V9.3z"/><path d="M12 22V11h5a3.5 3.5 0 010 7h-5" stroke-linecap="round"/></svg>
+      <span>Prime Tech<small>Soluções Tecnológicas</small></span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como trabalhamos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="btn">Falar conosco</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Sites · Software · Automação · IA</span>
+      <h1>Tecnologia sob medida para o seu negócio <em>ir mais longe</em>.</h1>
+      <p class="lead">A Prime Tech Soluções Tecnológicas cria sites, programas, sistemas, automações e soluções de inteligência artificial que resolvem problemas reais da sua empresa.</p>
+      <div class="cta">
+        <a href="#contato" class="btn">Pedir orçamento</a>
+        <a href="#servicos" class="btn ghost">Conhecer os serviços</a>
+      </div>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <pre><span class="m"># do problema à solução</span>
+<span class="c">$</span> prime novo-projeto
+<span class="g">✓</span> conversa e diagnóstico
+<span class="g">✓</span> proposta e escopo aprovados
+<span class="g">✓</span> desenvolvimento em etapas
+<span class="c">→</span> publicando em produção…
+<span class="g">✓</span> pronto. suporte ativo.</pre>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="tag">O que fazemos</span>
+      <h2>Soluções para cada etapa da sua operação digital</h2>
+      <p>Do site que apresenta a sua empresa à inteligência artificial que trabalha por ela. Os serviços se combinam conforme a sua necessidade.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+        <h3>Sites e landing pages</h3>
+        <p>Páginas rápidas e bonitas no celular e no computador, pensadas para transformar visitantes em contatos e clientes.</p>
+        <ul><li>Design responsivo e moderno</li><li>Otimização para buscas (SEO)</li><li>Formulários e botão de WhatsApp</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></div>
+        <h3>Softwares e programas sob medida</h3>
+        <p>Programas e sistemas internos criados em torno da rotina da sua equipe, sem adaptações forçadas.</p>
+        <ul><li>Levantamento de requisitos</li><li>Cadastros, controles e relatórios</li><li>Manutenção e evolução contínuas</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+        <h3>Sistemas e aplicações web</h3>
+        <p>Painéis, portais e plataformas acessíveis de qualquer lugar, com segurança e sem nada para instalar.</p>
+        <ul><li>Dashboards e painéis de gestão</li><li>Áreas de login e permissões</li><li>Integração com APIs e pagamentos</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Automação de processos</h3>
+        <p>Tarefas repetitivas viram rotinas automáticas, com menos erros e mais tempo livre para o que importa.</p>
+        <ul><li>Integração entre sistemas</li><li>Relatórios e planilhas automáticos</li><li>Avisos e disparos programados</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 7V3M9 13h.01M15 13h.01M9 16h6"/></svg></div>
+        <h3>Inteligência artificial</h3>
+        <p>IA aplicada ao dia a dia da empresa, com foco em resultado prático e não em modismo.</p>
+        <ul><li>Assistentes e atendimento automatizado</li><li>Leitura e extração de dados de documentos</li><li>Análise de dados e previsões</li></ul>
+      </article>
+      <article class="card cta-card">
+        <h3>Tem uma ideia ou um problema?</h3>
+        <p>Conte como funciona a sua operação hoje. Vamos avaliar qual é o melhor caminho, sem compromisso.</p>
+        <a href="#contato" class="btn">Conversar agora</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="processo" class="alt">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="tag">Como trabalhamos</span>
+      <h2>Um processo simples, claro e acompanhado de perto</h2>
+      <p>Você sabe o que está sendo feito, em que prazo e por quanto, do início ao fim.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Conversa e diagnóstico</h3><p>Ouvimos você, entendemos a operação e identificamos onde a tecnologia pode ajudar de verdade.</p></div>
+      <div class="step"><h3>Proposta clara</h3><p>Combinamos escopo, prazo e investimento antes de começar. Nada de surpresas no meio do caminho.</p></div>
+      <div class="step"><h3>Desenvolvimento em etapas</h3><p>Você acompanha as entregas, valida cada parte e pede ajustes enquanto o projeto avança.</p></div>
+      <div class="step"><h3>Entrega e suporte</h3><p>Colocamos no ar, orientamos a sua equipe e continuamos por perto para evoluir a solução.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="tag">Por que a Prime Tech</span>
+      <h2>Tecnologia com a cabeça no seu resultado</h2>
+      <p>Somos uma empresa de TI que une desenvolvimento, automação e inteligência artificial para entregar soluções práticas, que funcionam no dia a dia.</p>
+    </div>
+    <div class="vals">
+      <div class="val"><h3>Transparência</h3><p>Escopo, prazo e custo combinados antes de começar, e comunicação direta durante todo o projeto.</p></div>
+      <div class="val"><h3>Foco no negócio</h3><p>Cada entrega tem um objetivo por trás, como economizar tempo, reduzir erros ou vender mais.</p></div>
+      <div class="val"><h3>Parceria contínua</h3><p>O trabalho não termina na entrega. Acompanhamos e evoluímos a solução junto com a sua empresa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="alt">
+  <div class="wrap contact">
+    <div>
+      <span class="tag">Vamos conversar</span>
+      <div class="sec-h" style="margin:10px 0 0">
+        <h2>Conte o seu desafio</h2>
+        <p>Descreva em poucas linhas o que você precisa. Respondemos com um primeiro retorno, sem compromisso.</p>
+      </div>
+      <!-- O número do WhatsApp é definido no script, no fim do arquivo (constante WHATSAPP) -->
+      <a id="wa" class="btn wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <form id="fcontato" name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contato">
+      <p class="hp"><label>Não preencha: <input name="bot-field"></label></p>
+      <div class="row2">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Assunto
+        <select name="assunto">
+          <option>Site ou landing page</option>
+          <option>Software ou programa sob medida</option>
+          <option>Sistema web</option>
+          <option>Automação de processos</option>
+          <option>Inteligência artificial</option>
+          <option>Outro assunto</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" required></textarea></label>
+      <button class="btn" type="submit">Enviar mensagem</button>
+      <p id="fmsg" role="status" style="margin:0;font-weight:600"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Prime Tech</b> Soluções Tecnológicas<br>Sites · Software · Automação · Inteligência Artificial</div>
+    <div>© 2026 Prime Tech Soluções Tecnológicas. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script>
+const b=document.getElementById("burger"),l=document.getElementById("links");
+b.addEventListener("click",()=>{const o=l.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+l.addEventListener("click",e=>{if(e.target.tagName==="A"){l.classList.remove("open");b.setAttribute("aria-expanded","false")}});
+
+// ====== CONTATO ======
+// Troque pelo WhatsApp da empresa: código do país + DDD + número, só dígitos (ex.: 5511999998888)
+const WHATSAPP='5513981366431';
+const wa=t=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t);
+document.getElementById('wa').href=wa('Olá! Gostaria de um orçamento com a Prime Tech.');
+
+// Formulário: tenta enviar pela Netlify; se não houver Netlify (ex.: GitHub Pages), envia pelo WhatsApp
+const f=document.getElementById('fcontato'),fm=document.getElementById('fmsg');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=new FormData(f);
+  if(d.get('bot-field'))return;
+  const btn=f.querySelector('button[type=submit]');
+  btn.disabled=true;fm.textContent='Enviando…';
+  try{
+    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()});
+    if(!r.ok)throw new Error(r.status);
+    f.reset();fm.textContent='Mensagem enviada! Em breve entraremos em contato.';
+  }catch(err){
+    const t=`Olá! Meu nome é ${d.get('nome')}.\nE-mail: ${d.get('email')}\nAssunto: ${d.get('assunto')}\n\n${d.get('mensagem')}`;
+    fm.textContent='Abrindo o WhatsApp para você enviar a mensagem…';
+    if(!window.open(wa(t),'_blank'))location.href=wa(t);
+  }
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
