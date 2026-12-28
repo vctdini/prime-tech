@@ -66,6 +66,11 @@ section{padding:84px 0}
 .preview-chrome i:nth-child(2){background:#fbbf24}.preview-chrome i:nth-child(3){background:#4ade80}
 .preview-chrome span{overflow:hidden;text-overflow:ellipsis;margin-left:4px}
 .site-preview iframe{position:absolute;top:27px;left:0;width:357.142cqw;height:685px;transform:scale(.28);transform-origin:top left;border:0;pointer-events:none;background:#fff}
+.cantina-mini{padding:12px 18px;color:#15243b;background:#fff}
+.cantina-mini-head{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#0e7490}
+.cantina-mini h4{font-size:14px;line-height:1.2;margin:11px 0 5px}
+.cantina-mini p{font-size:9px;line-height:1.4;margin:0 0 9px;color:#51607a}
+.cantina-mini-cta{display:inline-flex;padding:6px 9px;border-radius:7px;background:#0e7490;color:#fff;font-size:9px;font-weight:700}
 .ico{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--ac);display:grid;place-items:center;margin-bottom:16px}
 .ico svg{width:24px;height:24px}
 .card h3{font-size:19px;margin-bottom:8px}
@@ -200,7 +205,12 @@ footer b{color:#fff}
       <article class="card">
         <div class="site-preview">
           <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>cantina-bizurada.vercel.app</span></div>
-          <iframe src="https://cantina-bizurada.vercel.app/" title="Prévia do sistema Cantina Bizurada" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+          <div class="cantina-mini" aria-hidden="true">
+            <div class="cantina-mini-head"><strong>Cantina</strong><span>Entrar</span></div>
+            <h4>Controle de vendas e contas para sua cantina</h4>
+            <p>Venda no balcão, acompanhe as contas do mês e receba pedidos pelo catálogo.</p>
+            <span class="cantina-mini-cta">Teste grátis por 14 dias</span>
+          </div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 9h8M8 13h5M7 19v2M17 19v2"/></svg></div>
         <h3>Cantina Bizurada</h3>
