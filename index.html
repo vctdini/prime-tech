@@ -60,17 +60,17 @@ section{padding:84px 0}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
 .card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-4px);border-color:var(--ac)}
-.site-preview{height:218px;position:relative;overflow:hidden;container-type:inline-size;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 18px}
+.site-preview{height:218px;position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 18px}
 .preview-chrome{height:27px;display:flex;align-items:center;gap:6px;padding:0 10px;background:#eef2f7;border-bottom:1px solid #dbe2ee;color:#51607a;font-size:10px;white-space:nowrap;overflow:hidden}
 .preview-chrome i{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#f87171}
 .preview-chrome i:nth-child(2){background:#fbbf24}.preview-chrome i:nth-child(3){background:#4ade80}
-.preview-chrome span{overflow:hidden;text-overflow:ellipsis;margin-left:4px}
-.site-preview iframe{position:absolute;top:27px;left:0;width:357.142cqw;height:685px;transform:scale(.28);transform-origin:top left;border:0;pointer-events:none;background:#fff}
-.cantina-mini{padding:12px 18px;color:#15243b;background:#fff}
-.cantina-mini-head{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#0e7490}
-.cantina-mini h4{font-size:14px;line-height:1.2;margin:11px 0 5px}
-.cantina-mini p{font-size:9px;line-height:1.4;margin:0 0 9px;color:#51607a}
-.cantina-mini-cta{display:inline-flex;padding:6px 9px;border-radius:7px;background:#0e7490;color:#fff;font-size:9px;font-weight:700}
+.preview-chrome span{overflow:hidden;text-overflow:ellipsis;margin-left:4px}.preview-chrome b{margin-left:auto;font-size:8px;font-weight:600;color:#65738b}
+.mock{height:190px;overflow:hidden;padding:12px 16px;font-family:Arial,sans-serif;line-height:1.3}
+.mock h4{font-size:15px;line-height:1.12;margin:8px 0 5px}.mock p{font-size:9px;line-height:1.4;margin:0 0 8px}.mock .mock-button{display:inline-block;border-radius:5px;padding:5px 8px;font-size:8px;font-weight:700}
+.mock-doces{background:#fff8f5;color:#563b3c}.mock-doces .mock-nav{display:flex;justify-content:space-between;align-items:center;color:#763f52;font-size:9px;font-weight:700}.mock-doces .mock-button{background:#d65b83;color:white}.mock-doces .cake{position:absolute;right:18px;bottom:19px;width:70px;height:57px;border-radius:40px 40px 12px 12px;background:linear-gradient(#f6b6c8 0 26%,#fff 27% 44%,#dc8aa3 45% 70%,#fff 71%);box-shadow:0 5px 0 #b87587}.mock-bocha{background:#101114;color:#f4f4f5;text-align:center}.mock-bocha .mock-button{border:1px solid #85868c;color:#fff;margin:5px 3px}.mock-bocha .camera{height:86px;margin:7px 3px 0;border-radius:5px;background:radial-gradient(circle at 65% 45%,#24262a,#08090a 65%);border:1px solid #333}
+.mock-bravus{background:linear-gradient(120deg,#101412,#17221a);color:white;border-top:4px solid #b6fa31}.mock-bravus .mock-nav{display:flex;justify-content:space-between;color:#b6fa31;font-size:9px;font-weight:800}.mock-bravus h4{font-size:17px;max-width:185px;margin-top:18px}.mock-bravus p{color:#c7d2c4;max-width:185px}.mock-bravus .mock-button{background:#b6fa31;color:#101412}.mock-runner{position:absolute;right:12px;bottom:13px;width:52px;height:93px;border-radius:60% 45% 40% 45%;transform:rotate(-18deg);background:linear-gradient(145deg,#b6fa31 0 20%,#202923 21% 67%,#b6fa31 68%)}
+.mock-milico{background:#f4f7fb;color:#12325a}.mock-milico .mock-nav{margin:-12px -16px 10px;padding:8px 16px;background:#153b68;color:#fff;font-size:9px;font-weight:700}.mock-milico h4{font-size:15px}.mock-milico p{color:#53677e}.mock-search{padding:6px 8px;background:white;border:1px solid #d5dfeb;border-radius:5px;color:#8190a1;font-size:8px}.mock-chips{display:flex;gap:4px;margin-top:7px}.mock-chips span{border-radius:9px;padding:3px 6px;background:#dceaf7;color:#245987;font-size:7px}
+.mock-cantina{background:#f6fbfb;color:#15243b}.mock-cantina .mock-nav{display:flex;justify-content:space-between;color:#0e7490;font-size:9px;font-weight:700}.mock-cantina h4{font-size:15px;max-width:255px;margin-top:13px}.mock-cantina p{color:#51607a;max-width:270px}.mock-cantina .mock-button{background:#0e7490;color:#fff}.mock-cantina .mock-note{margin-top:8px;color:#0e7490;font-size:8px}
 .ico{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--ac);display:grid;place-items:center;margin-bottom:16px}
 .ico svg{width:24px;height:24px}
 .card h3{font-size:19px;margin-bottom:8px}
@@ -160,8 +160,8 @@ footer b{color:#fff}
     <div class="cards">
       <article class="card">
         <div class="site-preview">
-          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>docesmomentosuba.netlify.app</span></div>
-          <iframe src="https://docesmomentosuba.netlify.app/" title="Prévia do site Doces Momentos" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>docesmomentosuba.netlify.app</span><b>prévia visual</b></div>
+          <div class="mock mock-doces" aria-hidden="true"><div class="mock-nav"><strong>DocesMomentos</strong><span>Início　 Cardápio　 Contato</span></div><h4>Adoce seus dias com nossos bolos inesquecíveis.</h4><p>FEITO À MÃO COM AMOR</p><span class="mock-button">Ver Cardápio</span><div class="cake"></div></div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
         <h3>Doces Momentos</h3>
@@ -170,8 +170,8 @@ footer b{color:#fff}
       </article>
       <article class="card">
         <div class="site-preview">
-          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bochaweb.netlify.app</span></div>
-          <iframe src="https://bochaweb.netlify.app/" title="Prévia do site Bocha Web" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bochaweb.netlify.app</span><b>prévia visual</b></div>
+          <div class="mock mock-bocha" aria-hidden="true"><h4>⚪ Medidor de Bocha</h4><p>Toque em 📷 para tirar a foto.</p><span class="mock-button">📷 Medir</span><span class="mock-button">↻ Reiniciar</span><div class="camera"></div></div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
         <h3>Bocha Web</h3>
@@ -180,8 +180,8 @@ footer b{color:#fff}
       </article>
       <article class="card">
         <div class="site-preview">
-          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bravusrunning.pages.dev</span></div>
-          <iframe src="https://bravusrunning.pages.dev/" title="Prévia do site Bravus Running" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bravusrunning.pages.dev</span><b>prévia visual</b></div>
+          <div class="mock mock-bravus" aria-hidden="true"><div class="mock-nav"><strong>BRAVUS RUNNING</strong><span>PLANOS　 SOBRE</span></div><h4>SUA EVOLUÇÃO COMEÇA AQUI.</h4><p>Treinamento de corrida individualizado para seus objetivos.</p><span class="mock-button">Fale com um treinador</span><div class="mock-runner"></div></div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5h16v14zM8 9h8M8 13h5"/></svg></div>
         <h3>Bravus Running</h3>
@@ -192,8 +192,8 @@ footer b{color:#fff}
       </article>
       <article class="card">
         <div class="site-preview">
-          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>milicoaudaz.com.br</span></div>
-          <iframe src="https://milicoaudaz.com.br/" title="Prévia do site Milico Audaz" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>milicoaudaz.com.br</span><b>prévia visual</b></div>
+          <div class="mock mock-milico" aria-hidden="true"><div class="mock-nav">MILICO AUDAZ　　Ferramentas　 Guias</div><h4>Suas contas militares, sem enrolação.</h4><p>Simuladores e informações para apoiar seu planejamento.</p><div class="mock-search">⌕　O que você quer calcular?</div><div class="mock-chips"><span>Remuneração</span><span>Benefícios</span><span>Preparo físico</span></div></div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
         <h3>Milico Audaz</h3>
@@ -204,13 +204,8 @@ footer b{color:#fff}
       </article>
       <article class="card">
         <div class="site-preview">
-          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>cantina-bizurada.vercel.app</span></div>
-          <div class="cantina-mini" aria-hidden="true">
-            <div class="cantina-mini-head"><strong>Cantina</strong><span>Entrar</span></div>
-            <h4>Controle de vendas e contas para sua cantina</h4>
-            <p>Venda no balcão, acompanhe as contas do mês e receba pedidos pelo catálogo.</p>
-            <span class="cantina-mini-cta">Teste grátis por 14 dias</span>
-          </div>
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>cantina-bizurada.vercel.app</span><b>prévia visual</b></div>
+          <div class="mock mock-cantina" aria-hidden="true"><div class="mock-nav"><strong>Cantina</strong><span>Entrar</span></div><h4>Controle de vendas e contas para sua cantina</h4><p>Venda no balcão, deixe na conta do cliente e feche o mês pelo celular.</p><span class="mock-button">Começar teste grátis de 14 dias</span><div class="mock-note">Catálogo online · Controle de contas · Cobrança pelo WhatsApp</div></div>
         </div>
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 9h8M8 13h5M7 19v2M17 19v2"/></svg></div>
         <h3>Cantina Bizurada</h3>
