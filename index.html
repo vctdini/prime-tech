@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Prime Tech Soluções Tecnológicas | Sites, Software, Automação e IA</title>
-<meta name="description" content="A Prime Tech desenvolve sites, programas, sistemas sob medida, automações e soluções de inteligência artificial para empresas.">
+<title>Prime Tech | Sites e landing pages para pequenos negócios</title>
+<meta name="description" content="Sites e landing pages claros, rápidos e adaptados para celular. Conheça a Prime Tech e peça uma conversa pelo WhatsApp.">
 <meta name="theme-color" content="#0b2545">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,6 +60,12 @@ section{padding:84px 0}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
 .card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.site-preview{height:218px;position:relative;overflow:hidden;container-type:inline-size;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 18px}
+.preview-chrome{height:27px;display:flex;align-items:center;gap:6px;padding:0 10px;background:#eef2f7;border-bottom:1px solid #dbe2ee;color:#51607a;font-size:10px;white-space:nowrap;overflow:hidden}
+.preview-chrome i{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#f87171}
+.preview-chrome i:nth-child(2){background:#fbbf24}.preview-chrome i:nth-child(3){background:#4ade80}
+.preview-chrome span{overflow:hidden;text-overflow:ellipsis;margin-left:4px}
+.site-preview iframe{position:absolute;top:27px;left:0;width:357.142cqw;height:685px;transform:scale(.28);transform-origin:top left;border:0;pointer-events:none;background:#fff}
 .ico{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--ac);display:grid;place-items:center;margin-bottom:16px}
 .ico svg{width:24px;height:24px}
 .card h3{font-size:19px;margin-bottom:8px}
@@ -105,12 +111,11 @@ footer b{color:#fff}
       <span>Prime Tech<small>Soluções Tecnológicas</small></span>
     </a>
     <nav class="links" id="links">
-      <a href="#servicos">Serviços</a>
-      <a href="#processo">Como trabalhamos</a>
-      <a href="#diferenciais">Diferenciais</a>
+      <a href="#servicos">O que faço</a>
+      <a href="#processo">Como funciona</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a href="#contato" class="btn">Falar conosco</a>
+    <a href="#contato" class="btn">Pedir uma conversa</a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div>
 </header>
@@ -119,23 +124,92 @@ footer b{color:#fff}
 <section class="hero">
   <div class="wrap grid">
     <div>
-      <span class="eyebrow">Sites · Software · Automação · IA</span>
-      <h1>Tecnologia sob medida para o seu negócio <em>ir mais longe</em>.</h1>
-      <p class="lead">A Prime Tech Soluções Tecnológicas cria sites, programas, sistemas, automações e soluções de inteligência artificial que resolvem problemas reais da sua empresa.</p>
+      <span class="eyebrow">Sites e landing pages para pequenos negócios</span>
+      <h1>Seu negócio merece uma presença digital <em>clara e profissional</em>.</h1>
+      <p class="lead">Eu crio páginas rápidas e adaptadas para celular que explicam seu serviço, mostram como entrar em contato e ajudam seu negócio a ser encontrado online.</p>
       <div class="cta">
-        <a href="#contato" class="btn">Pedir orçamento</a>
-        <a href="#servicos" class="btn ghost">Conhecer os serviços</a>
+        <a href="#contato" class="btn">Conversar sobre meu site</a>
+        <a href="#projetos" class="btn ghost">Ver projeto demonstrativo</a>
       </div>
     </div>
     <div class="term" aria-hidden="true">
       <div class="bar"><i></i><i></i><i></i></div>
-      <pre><span class="m"># do problema à solução</span>
-<span class="c">$</span> prime novo-projeto
-<span class="g">✓</span> conversa e diagnóstico
-<span class="g">✓</span> proposta e escopo aprovados
-<span class="g">✓</span> desenvolvimento em etapas
-<span class="c">→</span> publicando em produção…
-<span class="g">✓</span> pronto. suporte ativo.</pre>
+      <pre><span class="m"># uma página feita para o seu negócio</span>
+<span class="c">$</span> prime criar-presenca
+<span class="g">✓</span> objetivo e público definidos
+<span class="g">✓</span> conteúdo organizado
+<span class="g">✓</span> layout pensado para celular
+<span class="c">→</span> revisão e publicação…
+<span class="g">✓</span> seu site pronto para receber visitas</pre>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="tag">Projetos</span>
+      <h2>Projetos que já desenvolvi</h2>
+      <p>Sites e produtos digitais desenvolvidos pela Prime Tech. Acesse as versões públicas pelos botões dos projetos.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="site-preview">
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>docesmomentosuba.netlify.app</span></div>
+          <iframe src="https://docesmomentosuba.netlify.app/" title="Prévia do site Doces Momentos" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+        </div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+        <h3>Doces Momentos</h3>
+        <p>Projeto de site para uma marca de doces.</p>
+        <a class="btn" href="https://docesmomentosuba.netlify.app/" target="_blank" rel="noopener">Ver site</a>
+      </article>
+      <article class="card">
+        <div class="site-preview">
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bochaweb.netlify.app</span></div>
+          <iframe src="https://bochaweb.netlify.app/" title="Prévia do site Bocha Web" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+        </div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+        <h3>Bocha Web</h3>
+        <p>Projeto web desenvolvido pela Prime Tech.</p>
+        <a class="btn" href="https://bochaweb.netlify.app/" target="_blank" rel="noopener">Ver site</a>
+      </article>
+      <article class="card">
+        <div class="site-preview">
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>bravusrunning.pages.dev</span></div>
+          <iframe src="https://bravusrunning.pages.dev/" title="Prévia do site Bravus Running" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+        </div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5h16v14zM8 9h8M8 13h5"/></svg></div>
+        <h3>Bravus Running</h3>
+        <p>Projeto publicado online.</p>
+        <div class="cta">
+          <a class="btn" href="https://bravusrunning.pages.dev" target="_blank" rel="noopener">Ver site</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="site-preview">
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>milicoaudaz.com.br</span></div>
+          <iframe src="https://milicoaudaz.com.br/" title="Prévia do site Milico Audaz" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+        </div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Milico Audaz</h3>
+        <p>Site independente com simuladores e guias para militares, incluindo remuneração, benefícios, deslocamentos e preparo físico. Os resultados são estimativas; o projeto não é oficial.</p>
+        <div class="cta">
+          <a class="btn" href="https://milicoaudaz.com.br" target="_blank" rel="noopener">Ver site</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="site-preview">
+          <div class="preview-chrome" aria-hidden="true"><i></i><i></i><i></i><span>cantina-bizurada.vercel.app</span></div>
+          <iframe src="https://cantina-bizurada.vercel.app/" title="Prévia do sistema Cantina Bizurada" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1"></iframe>
+        </div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 9h8M8 13h5M7 19v2M17 19v2"/></svg></div>
+        <h3>Cantina Bizurada</h3>
+        <p>Produto pronto para comercialização: vendas no balcão, contas mensais, catálogo de pedidos e cobrança assistida pelo WhatsApp. A cantina pode testar por 14 dias antes de adquirir o plano.</p>
+        <div class="cta">
+          <a class="btn" href="https://cantina-bizurada.vercel.app/" target="_blank" rel="noopener">Acessar sistema</a>
+          <a class="btn" href="#contato">Conhecer o plano</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -143,45 +217,33 @@ footer b{color:#fff}
 <section id="servicos">
   <div class="wrap">
     <div class="sec-h">
-      <span class="tag">O que fazemos</span>
-      <h2>Soluções para cada etapa da sua operação digital</h2>
-      <p>Do site que apresenta a sua empresa à inteligência artificial que trabalha por ela. Os serviços se combinam conforme a sua necessidade.</p>
+      <span class="tag">O que faço</span>
+      <h2>Uma página profissional, sem complicar</h2>
+      <p>Começo com sites institucionais e landing pages para pequenos negócios. O escopo é combinado antes do desenvolvimento, de acordo com o que você precisa.</p>
     </div>
     <div class="cards">
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
-        <h3>Sites e landing pages</h3>
-        <p>Páginas rápidas e bonitas no celular e no computador, pensadas para transformar visitantes em contatos e clientes.</p>
-        <ul><li>Design responsivo e moderno</li><li>Otimização para buscas (SEO)</li><li>Formulários e botão de WhatsApp</li></ul>
+        <h3>Landing pages</h3>
+        <p>Uma página direta para apresentar um produto, serviço ou campanha e convidar o visitante a entrar em contato.</p>
+        <ul><li>Layout adaptado para celular</li><li>Conteúdo organizado por objetivo</li><li>Botão de WhatsApp ou contato</li></ul>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></div>
-        <h3>Softwares e programas sob medida</h3>
-        <p>Programas e sistemas internos criados em torno da rotina da sua equipe, sem adaptações forçadas.</p>
-        <ul><li>Levantamento de requisitos</li><li>Cadastros, controles e relatórios</li><li>Manutenção e evolução contínuas</li></ul>
+        <h3>Sites institucionais</h3>
+        <p>Uma presença online para explicar o que sua empresa oferece, apresentar informações importantes e facilitar o primeiro contato.</p>
+        <ul><li>Seções sobre a empresa e serviços</li><li>Links para redes sociais</li><li>Contato fácil de encontrar</li></ul>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
-        <h3>Sistemas e aplicações web</h3>
-        <p>Painéis, portais e plataformas acessíveis de qualquer lugar, com segurança e sem nada para instalar.</p>
-        <ul><li>Dashboards e painéis de gestão</li><li>Áreas de login e permissões</li><li>Integração com APIs e pagamentos</li></ul>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <h3>Automação de processos</h3>
-        <p>Tarefas repetitivas viram rotinas automáticas, com menos erros e mais tempo livre para o que importa.</p>
-        <ul><li>Integração entre sistemas</li><li>Relatórios e planilhas automáticos</li><li>Avisos e disparos programados</li></ul>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 7V3M9 13h.01M15 13h.01M9 16h6"/></svg></div>
-        <h3>Inteligência artificial</h3>
-        <p>IA aplicada ao dia a dia da empresa, com foco em resultado prático e não em modismo.</p>
-        <ul><li>Assistentes e atendimento automatizado</li><li>Leitura e extração de dados de documentos</li><li>Análise de dados e previsões</li></ul>
+        <h3>Ajustes e manutenção</h3>
+        <p>Pequenas melhorias em sites existentes, avaliadas caso a caso antes de combinar prazo e valor.</p>
+        <ul><li>Atualização de textos e links</li><li>Correções visuais simples</li><li>Revisão de experiência no celular</li></ul>
       </article>
       <article class="card cta-card">
-        <h3>Tem uma ideia ou um problema?</h3>
-        <p>Conte como funciona a sua operação hoje. Vamos avaliar qual é o melhor caminho, sem compromisso.</p>
-        <a href="#contato" class="btn">Conversar agora</a>
+        <h3>Vamos conversar sobre sua página?</h3>
+        <p>Me conte o que sua empresa faz e o que você gostaria que o site ajudasse a resolver.</p>
+        <a href="#contato" class="btn">Falar pelo WhatsApp</a>
       </article>
     </div>
   </div>
@@ -195,10 +257,10 @@ footer b{color:#fff}
       <p>Você sabe o que está sendo feito, em que prazo e por quanto, do início ao fim.</p>
     </div>
     <div class="steps">
-      <div class="step"><h3>Conversa e diagnóstico</h3><p>Ouvimos você, entendemos a operação e identificamos onde a tecnologia pode ajudar de verdade.</p></div>
-      <div class="step"><h3>Proposta clara</h3><p>Combinamos escopo, prazo e investimento antes de começar. Nada de surpresas no meio do caminho.</p></div>
-      <div class="step"><h3>Desenvolvimento em etapas</h3><p>Você acompanha as entregas, valida cada parte e pede ajustes enquanto o projeto avança.</p></div>
-      <div class="step"><h3>Entrega e suporte</h3><p>Colocamos no ar, orientamos a sua equipe e continuamos por perto para evoluir a solução.</p></div>
+      <div class="step"><h3>Conversa inicial</h3><p>Entendo seu negócio, quem você quer alcançar e o que a página precisa resolver.</p></div>
+      <div class="step"><h3>Escopo e valor</h3><p>Definimos páginas, conteúdo, prazo e investimento antes de iniciar.</p></div>
+      <div class="step"><h3>Criação e revisão</h3><p>Você acompanha a página e pode revisar o conteúdo antes da publicação.</p></div>
+      <div class="step"><h3>Publicação</h3><p>Com a aprovação final, publico o site e explico os próximos passos.</p></div>
     </div>
   </div>
 </section>
@@ -206,14 +268,14 @@ footer b{color:#fff}
 <section id="diferenciais">
   <div class="wrap">
     <div class="sec-h">
-      <span class="tag">Por que a Prime Tech</span>
-      <h2>Tecnologia com a cabeça no seu resultado</h2>
-      <p>Somos uma empresa de TI que une desenvolvimento, automação e inteligência artificial para entregar soluções práticas, que funcionam no dia a dia.</p>
+      <span class="tag">Como trabalho</span>
+      <h2>Clareza do primeiro papo à entrega</h2>
+      <p>Sou responsável pelo desenvolvimento da Prime Tech. Alinho o que será feito e mantenho a conversa aberta durante o projeto.</p>
     </div>
     <div class="vals">
       <div class="val"><h3>Transparência</h3><p>Escopo, prazo e custo combinados antes de começar, e comunicação direta durante todo o projeto.</p></div>
       <div class="val"><h3>Foco no negócio</h3><p>Cada entrega tem um objetivo por trás, como economizar tempo, reduzir erros ou vender mais.</p></div>
-      <div class="val"><h3>Parceria contínua</h3><p>O trabalho não termina na entrega. Acompanhamos e evoluímos a solução junto com a sua empresa.</p></div>
+      <div class="val"><h3>Escopo combinado</h3><p>Você sabe quais páginas e recursos estão incluídos antes de começarmos.</p></div>
     </div>
   </div>
 </section>
@@ -223,14 +285,13 @@ footer b{color:#fff}
     <div>
       <span class="tag">Vamos conversar</span>
       <div class="sec-h" style="margin:10px 0 0">
-        <h2>Conte o seu desafio</h2>
-        <p>Descreva em poucas linhas o que você precisa. Respondemos com um primeiro retorno, sem compromisso.</p>
+        <h2>Vamos conversar sobre seu projeto</h2>
+        <p>Me conte um pouco sobre seu negócio e o que você espera do site. A conversa inicial é sem compromisso.</p>
       </div>
       <!-- O número do WhatsApp é definido no script, no fim do arquivo (constante WHATSAPP) -->
       <a id="wa" class="btn wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </div>
-    <form id="fcontato" name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="contato">
+    <form id="fcontato" name="contato">
       <p class="hp"><label>Não preencha: <input name="bot-field"></label></p>
       <div class="row2">
         <label>Nome<input name="nome" required autocomplete="name"></label>
@@ -243,6 +304,7 @@ footer b{color:#fff}
           <option>Sistema web</option>
           <option>Automação de processos</option>
           <option>Inteligência artificial</option>
+          <option>Cantina Bizurada — sistema para cantinas</option>
           <option>Outro assunto</option>
         </select>
       </label>
@@ -256,8 +318,8 @@ footer b{color:#fff}
 
 <footer>
   <div class="wrap">
-    <div><b>Prime Tech</b> Soluções Tecnológicas<br>Sites · Software · Automação · Inteligência Artificial</div>
-    <div>© 2026 Prime Tech Soluções Tecnológicas. Todos os direitos reservados.</div>
+    <div><b>Prime Tech</b> Soluções Tecnológicas<br>Sites · Landing pages · Presença digital</div>
+      <div>© 2026 Prime Tech. Todos os direitos reservados.</div>
   </div>
 </footer>
 
@@ -272,24 +334,15 @@ const WHATSAPP='5513981366431';
 const wa=t=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t);
 document.getElementById('wa').href=wa('Olá! Gostaria de um orçamento com a Prime Tech.');
 
-// Formulário: tenta enviar pela Netlify; se não houver Netlify (ex.: GitHub Pages), envia pelo WhatsApp
+// O site é estático: o formulário monta a mensagem e abre o WhatsApp.
 const f=document.getElementById('fcontato'),fm=document.getElementById('fmsg');
 f.addEventListener('submit',async e=>{
   e.preventDefault();
   const d=new FormData(f);
   if(d.get('bot-field'))return;
-  const btn=f.querySelector('button[type=submit]');
-  btn.disabled=true;fm.textContent='Enviando…';
-  try{
-    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()});
-    if(!r.ok)throw new Error(r.status);
-    f.reset();fm.textContent='Mensagem enviada! Em breve entraremos em contato.';
-  }catch(err){
-    const t=`Olá! Meu nome é ${d.get('nome')}.\nE-mail: ${d.get('email')}\nAssunto: ${d.get('assunto')}\n\n${d.get('mensagem')}`;
-    fm.textContent='Abrindo o WhatsApp para você enviar a mensagem…';
-    if(!window.open(wa(t),'_blank'))location.href=wa(t);
-  }
-  btn.disabled=false;
+  const t=`Olá! Meu nome é ${d.get('nome')}.\nE-mail: ${d.get('email')}\nAssunto: ${d.get('assunto')}\n\n${d.get('mensagem')}`;
+  fm.textContent='Abrindo o WhatsApp com sua mensagem…';
+  window.open(wa(t),'_blank','noopener');
 });
 </script>
 </body>
